@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>GameeRoid</title>
+    <link>https://gameeroid.com/news/</link>
+    <description>اخبار بازی و تکنولوژی از گیمی‌روید</description>
+    <image>
+      <url>gameeroid.svg</url>
+      <title>GameeRoid</title>
+      <link>https://gameeroid.com/news/</link>
+    </image>
+  </channel>
+</rss>
